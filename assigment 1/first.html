@@ -1,0 +1,190 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Background Assignment</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 30px;
+            font-family: 'Poppins', sans-serif;
+            position: relative;
+            isolation: isolate;
+            background: #e9dff0;
+        }
+
+        /* Background Image */
+
+        body::before {
+            content: "";
+            position: fixed;
+            inset: 0;
+            z-index: -2;
+            background-image: url("aashi.png");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            filter: saturate(0.65) sepia(0.15) hue-rotate(230deg) brightness(0.85);
+            transform: scale(1.02);
+        }
+
+        /* Lavender Overlay */
+
+        body::after {
+            content: "";
+            position: fixed;
+            inset: 0;
+            z-index: -1;
+            background: linear-gradient(
+                135deg,
+                rgba(96, 68, 119, 0.38),
+                rgba(190, 165, 210, 0.25),
+                rgba(40, 30, 55, 0.35)
+            );
+        }
+
+        /* Main Heading */
+
+        .page-heading {
+            font-family: 'Playfair Display', serif;
+            font-size: 36px;
+            color: whitesmoke;
+            /* background: linear-gradient(
+                135deg,
+                #eee5f3,
+                #f6f1eb
+            ); */
+            padding: 15px 40px;
+            /* border: 1px solid #d8c9e2; */
+            border-radius: 15px;
+            margin-bottom: 30px;
+            box-shadow: 0 5px 18px rgba(96, 68, 119, 0.12);
+            text-align: center;
+        }
+
+        /* Content Box */
+
+        .moutain {
+            width: 100%;
+            max-width: 1100px;
+            padding: 55px;
+            text-align: center;
+            background: rgba(255, 253, 251, 0.20);
+            border: 1px solid rgba(255, 255, 255, 0.45);
+            border-radius: 22px;
+            backdrop-filter: blur(7px);
+            box-shadow: 0 12px 35px rgba(50, 30, 70, 0.20);
+        }
+
+        /* Quote Heading */
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            color:whitesmoke;
+            font-size: 40px;
+            font-weight: 600;
+            line-height: 1.4;
+            margin-bottom: 25px;
+            padding: 22px 25px;
+            /* background: rgba(246, 241, 251, 0.90); */
+            /* border: 1px solid #e2d5eb; */
+            border-radius: 15px;
+            box-shadow: 0 5px 18px rgba(60, 40, 80, 0.12);
+        }
+
+        .line {
+            height: 3px;
+            width: 85px;
+            /* background: #e5d3f0; */
+            margin: 0 auto 25px;
+            border-radius: 10px;
+        }
+
+        p {
+            color: #fffdfb;
+            font-size: 18px;
+            line-height: 1.8;
+            font-weight: 400;
+            text-shadow: 1px 2px 8px rgba(40, 25, 55, 0.65);
+        }
+
+        /* Responsive Design */
+
+        @media(max-width: 768px) {
+
+            body {
+                padding: 20px;
+            }
+
+            .page-heading {
+                font-size: 30px;
+                padding: 12px 25px;
+            }
+
+            .moutain {
+                padding: 35px 25px;
+            }
+
+            h1 {
+                font-size: 30px;
+            }
+
+            p {
+                font-size: 15px;
+            }
+        }
+
+        @media(max-width: 450px) {
+
+            .page-heading {
+                font-size: 25px;
+            }
+
+            h1 {
+                font-size: 24px;
+            }
+
+            p {
+                font-size: 13px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h2 class="page-heading">Background </h2>
+
+    <div class="moutain">
+
+        <h1>
+            Beneath the starry sky, dreams sparkle like pearls scattered across the universe.
+        </h1>
+
+        <div class="line"></div>
+
+        <p>
+            In the silence of the night, every star whispers a beautiful reminder — never stop dreaming.
+        </p>
+
+    </div>
+
+</body>
+</html>

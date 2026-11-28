@@ -1,0 +1,268 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Gallery</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #F5F0E8;
+            color: #333044;
+        }
+
+        /* Header */
+
+        .header {
+            padding: 30px 7%;
+            text-align: center;
+            border-bottom: 1px solid #C8BBDD;
+            background: #EAE3F0;
+        }
+
+        .header h1 {
+            font-size: 42px;
+            font-weight: normal;
+            letter-spacing: 2px;
+            color: #514563;
+        }
+
+        .header span {
+            color: #8B7AAE;
+            font-style: italic;
+        }
+
+        /* Gallery */
+
+        .gallery-section {
+            width: 88%;
+            margin: 45px auto 70px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 22px;
+        }
+
+        /* Image Cards */
+
+        .card {
+            background: #EAE3F0;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid #C8BBDD;
+            transition: 0.4s;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 10px 25px rgba(107, 91, 130, 0.20);
+        }
+
+        .card img {
+            width: 100%;
+            height: 210px;
+            display: block;
+            object-fit: cover;
+            transition: 0.5s;
+        }
+
+        .card:hover img {
+            transform: scale(1.07);
+        }
+
+        /* Image Name */
+
+        .card-content {
+            padding: 16px;
+            text-align: center;
+        }
+
+        .card-content h3 {
+            color: #6B5B82;
+            font-size: 17px;
+            font-weight: normal;
+            letter-spacing: 1px;
+        }
+
+        /* Footer */
+
+        footer {
+            background: #DDD3E9;
+            text-align: center;
+            padding: 22px;
+            border-top: 1px solid #C8BBDD;
+            color: #514563;
+        }
+
+        /* Responsive */
+
+        @media (max-width: 900px) {
+            .gallery {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 500px) {
+            .gallery {
+                grid-template-columns: 1fr;
+            }
+
+            .header h1 {
+                font-size: 32px;
+            }
+
+            .gallery-section {
+                width: 92%;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Heading -->
+
+    <header class="header">
+        <h1>Dynamic <span>Gallery</span></h1>
+    </header>
+
+    <!-- Image Gallery -->
+
+    <section class="gallery-section">
+
+        <div class="gallery">
+
+            <div class="card">
+                <img src="img1.jpg" alt="Autumn Forest">
+                <div class="card-content">
+                    <h3>Autumn</h3>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="img2.jpg" alt="Blue Paradise">
+                <div class="card-content">
+                    <h3>Ocean</h3>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="img3.jpg" alt="Green Nature">
+                <div class="card-content">
+                    <h3>Nature</h3>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="img4.jpg" alt="Night Sky">
+                <div class="card-content">
+                    <h3>Galaxy</h3>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="img2.jpg" alt="Ocean View">
+                <div class="card-content">
+                    <h3>Blue</h3>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="img4.jpg" alt="Milky Way">
+                <div class="card-content">
+                    <h3>Stars</h3>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="img1.jpg" alt="Golden Leaves">
+                <div class="card-content">
+                    <h3>Forest</h3>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="img3.jpg" alt="Green Trees">
+                <div class="card-content">
+                    <h3>Greenery</h3>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="img3.jpg" alt="Natural Beauty">
+                <div class="card-content">
+                    <h3>Natural</h3>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="img1.jpg" alt="Autumn Path">
+                <div class="card-content">
+                    <h3>Beauty</h3>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="img4.jpg" alt="Starry Night">
+                <div class="card-content">
+                    <h3>Night</h3>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="img2.jpg" alt="Tropical Beach">
+                <div class="card-content">
+                    <h3>Beach</h3>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="img1.jpg" alt="Forest Colours">
+                <div class="card-content">
+                    <h3>Colours</h3>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="img2.jpg" alt="Blue Water">
+                <div class="card-content">
+                    <h3>Water</h3>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="img3.jpg" alt="Green World">
+                <div class="card-content">
+                    <h3>Peace</h3>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="img4.jpg" alt="Beautiful Universe">
+                <div class="card-content">
+                    <h3>Universe</h3>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+        <p>© 2026 Dynamic Gallery</p>
+    </footer>
+
+</body>
+</html>

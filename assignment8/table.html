@@ -1,0 +1,252 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Table Assignment</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f6f1eb;
+    padding: 45px 20px;
+}
+
+/* Heading */
+.heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.heading h1 {
+    font-family: 'Playfair Display', serif;
+    color: #604477;
+    font-size: 42px;
+    margin-bottom: 8px;
+}
+
+.heading p {
+    color: #96889d;
+    font-size: 14px;
+}
+
+/* Table Container */
+.table-container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 25px;
+    background: #fffdfb;
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(75, 48, 93, 0.09);
+    overflow-x: auto;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 650px;
+}
+
+th {
+    background: #76558c;
+    color: white;
+    padding: 17px 12px;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+}
+
+td {
+    padding: 15px 12px;
+    text-align: center;
+    color: #51465d;
+    font-size: 14px;
+    border-bottom: 1px solid #eee6f0;
+}
+
+tr:nth-child(even) {
+    background: #f8f4fa;
+}
+
+tr:nth-child(odd) {
+    background: #fffdfb;
+}
+
+tbody tr {
+    transition: 0.3s;
+}
+
+tbody tr:hover {
+    background: #eee2f5;
+}
+
+/* First Column */
+td:first-child {
+    color: #76558c;
+    font-weight: 600;
+}
+
+/* Item Names */
+td:nth-child(2) {
+    font-weight: 600;
+    text-align: left;
+}
+
+/* Total Row */
+.total-row th {
+    background: #e9dcef;
+    color: #604477;
+    font-size: 15px;
+    padding: 18px 12px;
+}
+
+.total-row th:last-child {
+    background: #604477;
+    color: white;
+}
+
+/* Responsive */
+@media(max-width: 600px) {
+    body {
+        padding: 30px 12px;
+    }
+
+    .heading h1 {
+        font-size: 32px;
+    }
+
+    .table-container {
+        padding: 12px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="heading">
+    <h1>Table </h1>
+    <p>Product Details & Total Amount</p>
+</div>
+
+<div class="table-container">
+
+<table>
+
+<thead>
+<tr>
+    <th>Sr. No.</th>
+    <th>Items</th>
+    <th>Unit</th>
+    <th>Per Unit Price</th>
+    <th>Amount</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr>
+    <td>1</td>
+    <td>Television</td>
+    <td>50</td>
+    <td>40,000</td>
+    <td>2,00,000</td>
+</tr>
+
+<tr>
+    <td>2</td>
+    <td>Mobile</td>
+    <td>25</td>
+    <td>50,000</td>
+    <td>12,50,000</td>
+</tr>
+
+<tr>
+    <td>3</td>
+    <td>Tablet</td>
+    <td>25</td>
+    <td>50,000</td>
+    <td>12,50,000</td>
+</tr>
+
+<tr>
+    <td>4</td>
+    <td>Fan</td>
+    <td>50</td>
+    <td>50,000</td>
+    <td>2,50,000</td>
+</tr>
+
+<tr>
+    <td>5</td>
+    <td>Laptop</td>
+    <td>15</td>
+    <td>50,000</td>
+    <td>6,00,000</td>
+</tr>
+
+<tr>
+    <td>6</td>
+    <td>AC</td>
+    <td>5</td>
+    <td>1,00,000</td>
+    <td>2,00,000</td>
+</tr>
+
+<tr>
+    <td>7</td>
+    <td>Smart Watch</td>
+    <td>25</td>
+    <td>3,500</td>
+    <td>23,400</td>
+</tr>
+
+<tr>
+    <td>8</td>
+    <td>Washing Machine</td>
+    <td>25</td>
+    <td>2,50,000</td>
+    <td>1,23,000</td>
+</tr>
+
+<tr>
+    <td>9</td>
+    <td>Dyson</td>
+    <td>25</td>
+    <td>50,000</td>
+    <td>1,90,000</td>
+</tr>
+
+<tr>
+    <td>10</td>
+    <td>Fridge</td>
+    <td>1</td>
+    <td>5,00,000</td>
+    <td>3,00,000</td>
+</tr>
+
+</tbody>
+
+<tfoot>
+<tr class="total-row">
+    <th colspan="4">Total Amount</th>
+    <th>85,50,000</th>
+</tr>
+</tfoot>
+
+</table>
+
+</div>
+
+</body>
+</html>

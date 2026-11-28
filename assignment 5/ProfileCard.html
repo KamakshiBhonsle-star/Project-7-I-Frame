@@ -1,0 +1,465 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Profile Card UI UX Design</title>
+
+    <!-- Google Fonts CDN -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 30px;
+            background: linear-gradient(135deg, #F8F3E9, #EDE4F5, #F5EDF8);
+        }
+
+        /* Main Container */
+
+        .container {
+            width: 100%;
+            max-width: 1150px;
+            min-height: 570px;
+            display: flex;
+            background: #ffffff;
+            border-radius: 25px;
+            overflow: hidden;
+            box-shadow: 0 20px 60px rgba(107, 83, 133, 0.15);
+        }
+
+        /* Left Border */
+
+        .left {
+            width: 12px;
+            background: #8B75A5;
+        }
+
+        /* Heading Section */
+
+        .content {
+            width: 60%;
+            padding: 65px 30px;
+            display: flex;
+            align-items: center;
+            background: #F8F3E9;
+        }
+
+        .content h1 {
+            color: #59466F;
+            font-size: clamp(45px, 6vw, 82px);
+            font-weight: 800;
+            line-height: 1.5;
+            letter-spacing: -2px;
+        }
+
+        .content span {
+            display: block;
+            color: #9A83B5;
+        }
+
+        /* Profile Section */
+
+        .profile {
+            width: 40%;
+            min-width: 320px;
+            background: #ffffff;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* Profile Header */
+
+        .profile-top {
+            width: 100%;
+            height: 165px;
+            background: linear-gradient(135deg, #8B75A5, #B9A4CF);
+            position: relative;
+            display: flex;
+            justify-content: center;
+        }
+
+        .profile-top::before {
+            content: "";
+            position: absolute;
+            width: 180px;
+            height: 180px;
+            border: 1px solid rgba(255,255,255,0.35);
+            border-radius: 50%;
+            top: -90px;
+            right: -35px;
+        }
+
+        .profile-top::after {
+            content: "";
+            position: absolute;
+            width: 120px;
+            height: 120px;
+            border: 1px solid rgba(255,255,255,0.3);
+            border-radius: 50%;
+            bottom: -65px;
+            left: -35px;
+        }
+
+        /* Profile Image */
+
+        .image {
+            width: 130px;
+            height: 130px;
+            position: absolute;
+            bottom: -48px;
+            border: 6px solid white;
+            border-radius: 50%;
+            overflow: hidden;
+            background: #EDE4F5;
+            box-shadow: 0 8px 20px rgba(107, 83, 133, 0.2);
+            z-index: 1;
+        }
+
+        .image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Profile Information */
+
+        .details {
+            width: 100%;
+            padding: 62px 25px 28px;
+            text-align: center;
+        }
+
+        .details h2 {
+            font-size: 23px;
+            font-weight: 700;
+            color: #59466F;
+        }
+
+        .details h3 {
+            font-size: 15px;
+            color: #8B75A5;
+            font-weight: 600;
+            margin-top: 7px;
+        }
+
+        .details p {
+            color: #998BA5;
+            font-size: 13px;
+            margin-top: 5px;
+        }
+
+        /* Social Media Icons */
+
+        .social {
+            display: flex;
+            justify-content: center;
+            gap: 13px;
+            margin: 24px 0;
+        }
+
+        .social a {
+            width: 38px;
+            height: 38px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 50%;
+            background: #F0E9F7;
+            color: #806A9C;
+            font-size: 17px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .social a:hover {
+            background: #8B75A5;
+            color: white;
+            transform: translateY(-5px);
+        }
+
+        /* Buttons */
+
+        .buttons {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            margin-bottom: 25px;
+        }
+
+        .buttons a {
+            padding: 10px 22px;
+            border-radius: 25px;
+            font-size: 12px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .follow {
+            background: #8B75A5;
+            color: white;
+        }
+
+        .message {
+            border: 1px solid #8B75A5;
+            color: #806A9C;
+            background: white;
+        }
+
+        .buttons a:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 12px rgba(107, 83, 133, 0.18);
+        }
+
+        /* Like Comment Share */
+
+        .activity {
+            display: flex;
+            justify-content: space-around;
+            border-top: 1px solid #EEE7F3;
+            padding-top: 20px;
+        }
+
+        .activity div {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 5px;
+            color: #81748D;
+            font-size: 12px;
+        }
+
+        .activity i {
+            font-size: 19px;
+        }
+
+        .heart {
+            color: #D58BA5;
+        }
+
+        .comment {
+            color: #8B75A5;
+        }
+
+        .share {
+            color: #A99AB9;
+        }
+
+        /* Tablet Responsive */
+
+        @media (max-width: 850px) {
+
+            .container {
+                flex-direction: column;
+                max-width: 550px;
+            }
+
+            .left {
+                display: none;
+            }
+
+            .content {
+                width: 100%;
+                padding: 40px 25px;
+                justify-content: center;
+                text-align: center;
+            }
+
+            .content h1 {
+                font-size: 55px;
+                line-height: 1.3;
+            }
+
+            .profile {
+                width: 100%;
+                min-width: 0;
+            }
+        }
+
+        /* Mobile Responsive */
+
+        @media (max-width: 500px) {
+
+            body {
+                padding: 12px;
+            }
+
+            .container {
+                border-radius: 18px;
+            }
+
+            .content {
+                padding: 30px 12px;
+            }
+
+            .content h1 {
+                font-size: 36px;
+                letter-spacing: -1px;
+                line-height: 1.4;
+            }
+
+            .profile-top {
+                height: 145px;
+            }
+
+            .image {
+                width: 115px;
+                height: 115px;
+            }
+
+            .details {
+                padding: 58px 15px 25px;
+            }
+
+            .details h2 {
+                font-size: 21px;
+            }
+
+            .details h3 {
+                font-size: 14px;
+            }
+
+            .social {
+                gap: 10px;
+            }
+
+            .social a {
+                width: 35px;
+                height: 35px;
+                font-size: 15px;
+            }
+
+            .buttons a {
+                padding: 10px 15px;
+                font-size: 11px;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Left Border -->
+        <div class="left"></div>
+
+        <!-- Heading Section -->
+        <div class="content">
+
+            <h1>
+                Profile Card
+                <span>UI UX Design</span>
+            </h1>
+
+        </div>
+
+        <!-- Profile Card -->
+        <div class="profile">
+
+            <div class="profile-top">
+
+                <!-- Profile Image -->
+                <div class="image">
+                    <img src="img3.jpg" alt="Profile Photo">
+                </div>
+
+            </div>
+
+            <!-- Profile Details -->
+            <div class="details">
+
+                <h2>Website Developer</h2>
+
+                <h3>Dezyne École College</h3>
+
+                <p>BCA 1st Year</p>
+
+                <!-- Social Media Icons -->
+                <div class="social">
+
+                    <a href="#" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#" aria-label="LinkedIn">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+
+                    <a href="#" aria-label="GitHub">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+
+                    <a href="#" aria-label="Behance">
+                        <i class="fa-brands fa-behance"></i>
+                    </a>
+
+                </div>
+
+                <!-- Buttons -->
+                <div class="buttons">
+
+                    <a href="#" class="follow">
+                        <i class="fa-solid fa-user-plus"></i>
+                        Subscribe
+                    </a>
+
+                    <a href="#" class="message">
+                        <i class="fa-regular fa-envelope"></i>
+                        Message
+                    </a>
+
+                </div>
+
+                <!-- Activity Icons -->
+                <div class="activity">
+
+                    <div>
+                        <i class="fa-solid fa-heart heart"></i>
+                        <span>60.4k</span>
+                    </div>
+
+                    <div>
+                        <i class="fa-solid fa-comment comment"></i>
+                        <span>20k</span>
+                    </div>
+
+                    <div>
+                        <i class="fa-solid fa-share share"></i>
+                        <span>12.6k</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

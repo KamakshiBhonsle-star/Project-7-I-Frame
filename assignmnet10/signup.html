@@ -1,0 +1,224 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up Form</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #f6f1eb, #e9dff0);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 25px 15px;
+        }
+
+        .form-box {
+            width: 400px;
+            max-width: 100%;
+            padding: 35px;
+            background: #fffdfb;
+            border-radius: 18px;
+            box-shadow: 0 8px 25px rgba(96, 68, 119, 0.15);
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            text-align: center;
+            color: #604477;
+            font-size: 30px;
+            margin-bottom: 8px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #888;
+            font-size: 12px;
+            margin-bottom: 22px;
+        }
+
+        .form-group {
+            margin-bottom: 13px;
+        }
+
+        label {
+            display: block;
+            color: #51445c;
+            font-size: 13px;
+            margin-bottom: 5px;
+        }
+
+        input:not([type="radio"]):not([type="checkbox"]),
+        select {
+            width: 100%;
+            padding: 11px 12px;
+            border: 1px solid #d8c9e2;
+            border-radius: 8px;
+            outline: none;
+            font-size: 13px;
+            background: #fff;
+        }
+
+        input:focus,
+        select:focus {
+            border-color: #76558c;
+        }
+
+        .gender {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+            padding: 7px 0;
+            font-size: 13px;
+            color: #51445c;
+        }
+
+        .gender label {
+            display: inline;
+            margin-left: 4px;
+        }
+
+        .terms {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 12px;
+            color: #655a6c;
+            margin: 16px 0;
+        }
+
+        .terms input {
+            accent-color: #604477;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            background: #604477;
+            color: white;
+            font-size: 15px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #76558c;
+        }
+
+        .bottom-text {
+            text-align: center;
+            margin-top: 18px;
+            font-size: 12px;
+            color: #777;
+        }
+
+        .bottom-text a {
+            color: #604477;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        @media (max-width: 450px) {
+            .form-box {
+                padding: 25px 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="form-box">
+
+        <h1>Sign Up Form</h1>
+        <p class="subtitle">Create your account and get started</p>
+
+        <form action="#" method="post">
+
+            <div class="form-group">
+                <label>First Name</label>
+                <input type="text" placeholder="Enter first name" required>
+            </div>
+
+            <div class="form-group">
+                <label>Last Name</label>
+                <input type="text" placeholder="Enter last name" required>
+            </div>
+
+            <div class="form-group">
+                <label>Gender</label>
+                <div class="gender">
+                    <div>
+                        <input type="radio" name="gender" value="Female" required>
+                        <label>Female</label>
+                    </div>
+
+                    <div>
+                        <input type="radio" name="gender" value="Male">
+                        <label>Male</label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Phone Number</label>
+                <input type="tel" placeholder="Enter phone number" required>
+            </div>
+
+            <div class="form-group">
+                <label>Date of Birth</label>
+                <input type="date" required>
+            </div>
+
+            <div class="form-group">
+                <label>Email</label>
+                <input type="email" placeholder="Enter email address" required>
+            </div>
+
+            <div class="form-group">
+                <label>Confirm Email</label>
+                <input type="email" placeholder="Confirm email address" required>
+            </div>
+
+            <div class="form-group">
+                <label>Password</label>
+                <input type="password" placeholder="Enter password" required>
+            </div>
+
+            <div class="form-group">
+                <label>Confirm Password</label>
+                <input type="password" placeholder="Confirm password" required>
+            </div>
+
+            <div class="terms">
+                <input type="checkbox" required>
+                <span>I agree to the Terms and Conditions</span>
+            </div>
+
+            <button type="submit">Create Account</button>
+
+        </form>
+
+        <p class="bottom-text">
+            Already a member?
+            <a href="form.html">Login Now</a>
+        </p>
+
+    </div>
+
+</body>
+</html>

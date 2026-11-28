@@ -1,0 +1,170 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Box Model Assignment</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f6f1eb;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+/* Heading */
+h1 {
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    color: #604477;
+    font-size: 40px;
+    margin-bottom: 35px;
+}
+
+/* Main Container */
+.con {
+    width: 800px;
+    max-width: 100%;
+    min-height: 500px;
+    background: #e8dcef;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(75,48,93,0.12);
+}
+
+/* Margin */
+.box {
+    height: 420px;
+    width: 100%;
+    background: #d5c0e3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 35px;
+    border-radius: 12px;
+    position: relative;
+}
+
+.margin {
+    position: absolute;
+    top: 12px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #604477;
+    font-weight: 700;
+    font-size: 15px;
+}
+
+/* Border */
+.box1 {
+    width: 100%;
+    height: 100%;
+    background: #76558c;
+    border: 12px solid #49325f;
+    padding: 35px;
+    border-radius: 8px;
+    position: relative;
+}
+
+.Border {
+    position: absolute;
+    top: 8px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+/* Padding */
+.box2 {
+    width: 100%;
+    height: 100%;
+    background: #e8c9a0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+    color: #60452d;
+    font-size: 20px;
+    font-weight: 700;
+    position: relative;
+}
+
+.Padding {
+    position: absolute;
+    top: 8px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #604477;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+/* Responsive */
+@media(max-width: 600px) {
+    h1 {
+        font-size: 30px;
+    }
+
+    .con {
+        padding: 20px;
+        min-height: 400px;
+    }
+
+    .box {
+        height: 340px;
+        padding: 25px;
+    }
+
+    .box1 {
+        padding: 25px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<h1>Box plotting</h1>
+
+<div class="con">
+
+    <div class="box">
+
+        <p class="margin">MARGIN</p>
+
+        <div class="box1">
+
+            <p class="Border">BORDER</p>
+
+            <div class="box2">
+
+                <p class="Padding">PADDING</p>
+
+                CONTENT
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

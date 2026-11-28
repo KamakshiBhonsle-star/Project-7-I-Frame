@@ -1,0 +1,331 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Animation Assignment</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #f6f1eb, #eee5f3);
+            padding: 40px 5%;
+            color: #44364f;
+        }
+
+        .main-title {
+            text-align: center;
+            font-family: 'Playfair Display', serif;
+            font-size: 38px;
+            color: #604477;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #887a91;
+            font-size: 14px;
+            margin-bottom: 35px;
+        }
+
+        .section {
+            background: #fffdfb;
+            padding: 30px;
+            border-radius: 18px;
+            margin-bottom: 30px;
+            box-shadow: 0 8px 25px rgba(96, 68, 119, 0.10);
+        }
+
+        h2 {
+            font-family: 'Playfair Display', serif;
+            color: #604477;
+            font-size: 25px;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        /* First Animation Section */
+
+        .con {
+            min-height: 240px;
+            background: #f0e7f5;
+            border: 1px solid #e2d5eb;
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 30px;
+        }
+
+        .square {
+            height: 100px;
+            width: 100px;
+            border-radius: 12px;
+            color: white;
+            text-align: center;
+            line-height: 100px;
+            font-size: 13px;
+            font-weight: 500;
+            animation-duration: 3s;
+            animation-iteration-count: infinite;
+        }
+
+        .s1 {
+            background: #d84c65;
+            animation-name: colour;
+        }
+
+        @keyframes colour {
+            from { background: #d84c65; }
+            to { background: #76558c; }
+        }
+
+        .s2 {
+            background: #4d9b78;
+            animation-name: move;
+        }
+
+        @keyframes move {
+            0% { transform: translateY(0); }
+            50% { transform: translateY(35px); }
+            100% { transform: translateY(0); }
+        }
+
+        .s3 {
+            background: #8960ad;
+            animation-name: rotate;
+        }
+
+        @keyframes rotate {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .s4 {
+            background: #cc477b;
+            animation-name: pulse;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.3); }
+            100% { transform: scale(1); }
+        }
+
+        .s5 {
+            background: #777;
+            animation-name: fade;
+        }
+
+        @keyframes fade {
+            0% { opacity: 1; }
+            50% { opacity: 0.1; }
+            100% { opacity: 1; }
+        }
+
+        .s6 {
+            border: 10px solid #d5c6df;
+            border-top: 10px solid #604477;
+            border-radius: 50%;
+            animation-name: rotate;
+        }
+
+        /* Bottom Two Boxes */
+
+        .animation-row {
+            display: flex;
+            justify-content: space-evenly;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .left, .right {
+            height: 350px;
+            width: 500px;
+            flex: 0 1 500px;
+            border: 1px dashed #b8a4c8;
+            border-radius: 14px;
+            background: #f8f3fa;
+            overflow: hidden;
+        }
+
+        /* Moving Box */
+
+        .left {
+            position: relative;
+        }
+
+        .box {
+            height: 65px;
+            width: 65px;
+            background: #76558c;
+            border-radius: 10px;
+            animation: boxmove 4s infinite linear;
+        }
+
+        @keyframes boxmove {
+            0% {
+                transform: translate(0, 0);
+            }
+
+            25% {
+                transform: translate(434px, 0);
+            }
+
+            50% {
+                transform: translate(434px, 284px);
+            }
+
+            75% {
+                transform: translate(0, 284px);
+            }
+
+            100% {
+                transform: translate(0, 0);
+            }
+        }
+
+        /* Loading Balls */
+
+        .right {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        .ball {
+            height: 35px;
+            width: 35px;
+            border-radius: 50%;
+            animation-name: google;
+            animation-duration: 1.5s;
+            animation-iteration-count: infinite;
+            animation-timing-function: ease-in-out;
+        }
+
+        @keyframes google {
+            0%, 100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(35px);
+            }
+        }
+
+        .b1 { background: #8960ad; }
+        .b2 { background: #4285f4; animation-delay: .2s; }
+        .b3 { background: #f4c542; animation-delay: .4s; }
+        .b4 { background: #e84b55; animation-delay: .6s; }
+        .b5 { background: #ed923d; animation-delay: .8s; }
+
+        .label {
+            text-align: center;
+            color: #604477;
+            font-weight: 600;
+            margin-top: 15px;
+            font-size: 14px;
+        }
+
+        /* Responsive Design */
+
+        @media(max-width: 600px) {
+            body {
+                padding: 25px 15px;
+            }
+
+            .main-title {
+                font-size: 30px;
+            }
+
+            .section {
+                padding: 20px 15px;
+            }
+
+            .con {
+                gap: 25px;
+            }
+
+            .animation-row {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .left, .right {
+                width: 100%;
+                flex: none;
+            }
+
+            .box {
+                animation: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1 class="main-title">Animation </h1>
+    <p class="subtitle">Explore different animations using CSS</p>
+
+    <div class="section">
+
+        <h2>Different CSS Animations</h2>
+
+        <div class="con">
+
+            <div class="square s1">Color</div>
+            <div class="square s2">Move</div>
+            <div class="square s3">Rotate</div>
+            <div class="square s4">Pulse</div>
+            <div class="square s5">Fade</div>
+            <div class="square s6"></div>
+
+        </div>
+
+    </div>
+
+    <div class="section">
+
+        <h2>Moving Box & Loading Animation</h2>
+
+        <div class="animation-row">
+
+            <div>
+                <div class="left">
+                    <div class="box"></div>
+                </div>
+                <p class="label">Moving Box Animation</p>
+            </div>
+
+            <div>
+                <div class="right">
+
+                    <div class="ball b1"></div>
+                    <div class="ball b2"></div>
+                    <div class="ball b3"></div>
+                    <div class="ball b4"></div>
+                    <div class="ball b5"></div>
+
+                </div>
+                <p class="label">Loading Animation</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

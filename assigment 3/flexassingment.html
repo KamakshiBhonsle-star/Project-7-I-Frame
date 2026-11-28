@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex Box Layout</title>
+
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        body{
+            background-color: #F5F0E8;
+            font-family: Arial, sans-serif;
+            color: #333044;
+        }
+
+        h1{
+            text-align: center;
+            color: #6B5B82;
+            padding: 20px;
+        }
+
+        h2, h3{
+            text-align: center;
+            padding: 10px;
+            color: #333044;
+        }
+
+        .container{
+            height: 600px;
+            border: 2px solid #8B7AAE;
+            margin: 10px;
+        }
+
+        .header, .footer{
+            height: 20%;
+            background-color: #C8BBDD;
+        }
+
+        .center{
+            height: 60%;
+            display: flex;
+        }
+
+        .left{
+            height: 100%;
+            width: 30%;
+            background-color: #DDD3E9;
+        }
+
+        .right{
+            height: 100%;
+            width: 70%;
+            background-color: #F5F0E8;
+        }
+
+        .top{
+            height: 50%;
+            background-color: #B9A9D1;
+        }
+
+        .bottom{
+            height: 50%;
+            background-color: #D8CDE5;
+            display: flex;
+        }
+
+        .b1{
+            background-color: #C8BBDD;
+            width: 50%;
+        }
+
+        .b2{
+            background-color: #EAE3F0;
+            width: 50%;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Flex Box Layout</h1>
+
+    <div class="container">
+
+        <div class="header">
+            <h2>Header</h2>
+        </div>
+
+        <div class="center">
+
+            <div class="left">
+                <h2>Left</h2>
+            </div>
+
+            <div class="right">
+
+                <div class="top">
+                    <h2>Top</h2>
+                </div>
+
+                <div class="bottom">
+
+                    <div class="bottom1 b1">
+                        <h2>B Left</h2>
+                    </div>
+
+                    <div class="bottom1 b2">
+                        <h2>B Right</h2>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="footer
